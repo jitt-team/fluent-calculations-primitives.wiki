@@ -1,2 +1,2 @@
-[Introduction](introduction)
-[Basic Concepts](Basic-concepts)
+* [Introduction](introduction)
+* [Basic Concepts](Basic-concepts)
