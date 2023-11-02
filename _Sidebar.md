@@ -1,1 +1,1 @@
-[Home](home)
+# GETTING STARTED
