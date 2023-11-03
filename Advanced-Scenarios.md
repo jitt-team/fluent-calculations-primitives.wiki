@@ -1,8 +1,8 @@
-# Custom IValue
+# Rendering DOT Graph
+TBD
+
+# Custom IValue implementation
 TBD
 
 # Extending Number
-TBD
-
-# Rendering DOT Graph
 TBD
