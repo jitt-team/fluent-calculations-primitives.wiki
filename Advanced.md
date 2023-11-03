@@ -1,7 +1,7 @@
 # Rendering DOT Graph
 TBD
 
-# Creating own IValue implementation
+# IMplementing IValue
 TBD
 
 # Extending Number
