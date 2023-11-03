@@ -4,8 +4,8 @@ main class TBD
 # Value
 TBD
 
-## Available properties
-## Expression property
+## Properties
+## Expression
 
 # Number
 TBD
